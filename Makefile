@@ -34,6 +34,11 @@ test: ## تشغيل الاختبارات الآلية
 	cd backend && php artisan test
 
 docker: ## تشغيل عبر Docker
+	@if ! grep -qs '^APP_KEY=.' .env; then \
+		key="base64:$$(openssl rand -base64 32)" && \
+		printf '\n# Laravel encryption key used by docker-compose.yml. Keep it secret.\nAPP_KEY=%s\n' "$$key" >> .env && \
+		echo "Generated a new APP_KEY in .env"; \
+	fi
 	docker-compose up -d --build
 
 mobile-setup: ## إعداد بيئة FVM وحزم Flutter
