@@ -71,6 +71,9 @@ Mockup: https://claude.ai/artifact/6xH2z7iN6Vvsbg119TXUbP (private). All eight p
 v1.0.0 in French and Arabic, desktop and mobile, plus a sheet with palette, type, components and states (one language
 only, expired, no result, message sent). Legal pages follow the announcement layout, without its side box.
 
+**Photos in the mockup are placeholders** from Unsplash (free licence), not the institute. Replace all of them before
+launch. The director is a neutral silhouette, never a stranger's portrait.
+
 | Need | Tool |
 | :--- | :--- |
 | Design and comments | the Claude canvas above |

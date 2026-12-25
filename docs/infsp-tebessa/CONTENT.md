@@ -31,9 +31,15 @@ list for the current year.
 | Code | Short | French | Arabic |
 | :--- | :--- | :--- | :--- |
 | X01SANTE | ISP | Infirmier de santé publique | ممرض في الصحة العمومية |
+| W01SANTE | SF | Sage-femme de santé publique | قابلة في الصحة العمومية |
 | X09SANTE | MIM | Manipulateur en imagerie médicale de santé publique | مشغل أجهزة التصوير الطبي في الصحة العمومية |
 | X10SANTE | LABO | Laborantin de santé publique | مخبري في الصحة العمومية |
 | X13SANTE | ASS-MED | Assistant médical de santé publique | مساعد طبي في الصحة العمومية |
+
+**Sage-femme** was added on 2026-12-25 on the project owner's word that it is taught in Tébessa. [S1] does not list it for
+Tébessa, and gives "3 à 4 ans" and code W01SANTE on its general page. A web search also shows a separate category of
+institutes for midwives (INFSSF), so ask: is it taught by this institute or by another one in Tébessa, how long does it
+last, and which wilayas are served? Until then these three points stay "to confirm" on the site.
 
 ### Wilayas served, by programme ([S1], to confirm)
 

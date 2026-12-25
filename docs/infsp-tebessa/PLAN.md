@@ -1,6 +1,6 @@
 # INFSPM Tébessa: project plan
 
-**Status: v1.0.0 direction chosen (institutional site, Next.js and FastAPI). Design approval pending. No application code yet.**
+**Status: v1.0.0 direction chosen (institutional site, Next.js and FastAPI). Design approved. Waiting for the new repository.**
 
 Companion files: [REQUIREMENTS.md](REQUIREMENTS.md) (v1.0.0 requirements and later versions),
 [ARCHITECTURE.md](ARCHITECTURE.md) (how it is built), [DESIGN.md](DESIGN.md) (how it looks),
@@ -30,14 +30,14 @@ The right-hand column is planned by version in REQUIREMENTS.md.
 | 1 | What is v1.0.0? | **Decided:** institutional site, information only |
 | 2 | Which stack? | **Decided:** Next.js (React) for the site, FastAPI (Python) behind it |
 | 3 | Where does it live? | **Open.** Recommended: a new repository, since no starter code is reused. Blocks phase 0 |
-| 4 | Is the design approved? | **Open.** Blocks phase 1 |
+| 4 | Is the design approved? | **Yes**, by the project owner on 2026-12-25, with photos and Sage-femme added |
 | 5 | Written approval to publish in the institute's name, and rights to the logo's emblem? | **Open.** Blocks launch |
 | 6 | Hosting, and who approves content in both languages? | **Open.** Blocks phase 3 |
 
 ## 4. Phases
 
 ### Phase 0: finish the design, prepare the project
-- Design all screens. **Done 2026-12-25, waiting for approval** (decision 4).
+- Design all screens. **Done and approved 2026-12-25.**
 - Create the repository; copy `CLAUDE.md`, `.claude/agents/` and these documents into it. (main session)
 - Prove the riskiest link first: publish in FastAPI, see it on a cached Next.js page. (`backend-fastapi`, `frontend-nextjs`)
 - Project skeleton, Docker, PostgreSQL, GitHub Actions with every gate. (`devops`, `backend-fastapi`)
