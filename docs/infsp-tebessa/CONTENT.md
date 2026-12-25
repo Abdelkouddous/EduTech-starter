@@ -13,11 +13,12 @@ official text confirmed it.
 | Name (FR) | Institut National de Formation Supérieure Paramédicale de Tébessa | [S1], [S3] | to confirm |
 | Abbreviation | **INFSPM** in the sources. The request and the [S1] URL say "INFSP". | [S1], [S2], [S3] | to confirm |
 | Name (AR), variant 1 | المعهد الوطني للتكوين العالي لشبه الطبي تبسة | [S1] | to confirm |
-| Name (AR), variant 2 | المعهد الوطني للتكوين العالي شبه الطبي تبسة | [S4], the institute's apparent Facebook page | to confirm |
+| Name (AR), variant 2 | المعهد الوطني للتكوين العالي شبه الطبي تبسة | the logo supplied by the client; also [S4] | **used in the design**, to confirm |
 | Address | Route de Constantine, 12000 Tébessa | directory, via web search | to confirm |
 | Phone | 037 49 02 05 and 037 49 00 09 (one may be a fax) | directories, via web search | to confirm |
 | Email | infspmtebessa@inpfp.dz | directories and [S4], via web search | to confirm |
-| Director, history, capacity, logo, photos | not found | - | **missing** |
+| Name (FR) on the logo | Institut National de Formation Superieure Paramedical de Tebessa (no accents, "Paramedical" without the final e) | logo supplied by the client | spelling to confirm |
+| Director, history, capacity, photos | not found | - | **missing** |
 
 "Via web search" means the value came from a search summary; the page itself was not opened.
 The national body's list at [S5] is the best public source to check against.
