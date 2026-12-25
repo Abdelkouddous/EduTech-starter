@@ -32,7 +32,7 @@ We borrow principles, never their logo, photos, text, fonts or exact layout.
 
 ## 3. Home page, in order
 
-1. Slim top bar: language switch, phone, sign-in link once a private area exists
+1. Slim top bar: language switch, phone
 2. Header: logo, name in the current language, menu (Institute, Programmes, Admission, News, Documents, Contact)
 3. Main image, one sentence, two buttons: "Programmes" and "Admission"
 4. Pinned announcement, only when there is one
@@ -73,10 +73,9 @@ and Arabic, desktop and mobile, plus a palette, type and components sheet.
 | Need | Tool |
 | :--- | :--- |
 | Design and comments | the Claude canvas above |
-| Styles | Tailwind CSS 4, colours and sizes as variables |
-| Accessible menus, dialogs, tabs | Radix UI |
-| Icons | Lucide, already in the starter |
-| Component catalogue | Storybook, in French and Arabic |
+| Styles | Tailwind CSS 4 standalone, colours and sizes as variables |
+| Components | Jinja2 macros, shown together on a development-only page in both languages |
+| Icons | Lucide, as inline SVG |
 | Checks | Playwright, axe, Lighthouse |
 
 ## 6. Ready when
