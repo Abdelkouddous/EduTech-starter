@@ -53,14 +53,30 @@ Compared with infspm-alger.com, programmes and admission are added; the app bann
 | Buttons and links | `#0F766E` | white text 5.5 |
 | Pale bands | `#EAF1F0` | body text 13.9 |
 | Body text | `#14242A` | |
-| Accent, for dates and markers | `#C8843A` | never as text on white (3.1) |
+| Accent, for arches and thin lines | `#C8843A` | never as text (3.1 on white) |
+| Light accent, for announcements and labels on dark | `#EDC797` | |
 
 - **Type:** IBM Plex Sans and IBM Plex Sans Arabic, one family across both scripts, hosted on our server.
-- **Shape:** square or barely rounded corners, thin borders, almost no shadow, no gradients.
+- **Signature:** a Roman arch around the main photo and the director's portrait, a nod to the arch in Tébessa.
+- **Shape:** otherwise square corners, thin borders, almost no shadow, no gradients.
 - **Photos:** real and local. Stock images may fill a private prototype but never the live site.
 - **Motion:** short hover and focus changes only.
 
-## 5. Ready when
+## 5. Mockup and tools
+
+Mockup: https://claude.ai/artifact/6xH2z7iN6Vvsbg119TXUbP (private). Home, programme and news pages in French
+and Arabic, desktop and mobile, plus a palette, type and components sheet.
+
+| Need | Tool |
+| :--- | :--- |
+| Design and comments | the Claude canvas above |
+| Styles | Tailwind CSS 4, colours and sizes as variables |
+| Accessible menus, dialogs, tabs | Radix UI |
+| Icons | Lucide, already in the starter |
+| Component catalogue | Storybook, in French and Arabic |
+| Checks | Playwright, axe, Lighthouse |
+
+## 6. Ready when
 
 - Home, programme and news pages are approved as designs, in Arabic and French, at 375 px and 1280 px.
 - Set beside the references, the site holds up on photo quality, spacing and readability.
