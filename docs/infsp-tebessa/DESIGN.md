@@ -73,9 +73,11 @@ and Arabic, desktop and mobile, plus a palette, type and components sheet.
 | Need | Tool |
 | :--- | :--- |
 | Design and comments | the Claude canvas above |
-| Styles | Tailwind CSS 4 standalone, colours and sizes as variables |
-| Components | Jinja2 macros, shown together on a development-only page in both languages |
-| Icons | Lucide, as inline SVG |
+| Styles | Tailwind CSS 4, colours and sizes as variables |
+| Site | Next.js and React |
+| Accessible menus, dialogs, tabs | Radix UI |
+| Icons | Lucide |
+| Component catalogue | a development-only page showing every component in both languages |
 | Checks | Playwright, axe, Lighthouse |
 
 ## 6. Ready when
