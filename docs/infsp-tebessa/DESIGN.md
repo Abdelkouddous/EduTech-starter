@@ -49,7 +49,7 @@ Compared with infspm-alger.com, programmes and admission are added; the app bann
 
 | Role | Colour | Contrast |
 | :--- | :--- | :--- |
-| Header, footer, dark panels | `#0B3C49` | white text 11.9 |
+| Header, footer, dark panels | `#0B3C49` | white text 12.0 |
 | Buttons and links | `#0F766E` | white text 5.5 |
 | Pale bands | `#EAF1F0` | body text 13.9 |
 | Body text | `#14242A` | |
