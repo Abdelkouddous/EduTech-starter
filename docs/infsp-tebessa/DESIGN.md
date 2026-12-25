@@ -49,12 +49,14 @@ Compared with infspm-alger.com, programmes and admission are added; the app bann
 
 | Role | Colour | Contrast |
 | :--- | :--- | :--- |
-| Header, footer, dark panels | `#0B3C49` | white text 12.0 |
-| Buttons and links | `#0F766E` | white text 5.5 |
-| Pale bands | `#EAF1F0` | body text 13.9 |
-| Body text | `#14242A` | |
-| Accent, for arches and thin lines | `#C8843A` | never as text (3.1 on white) |
-| Light accent, for announcements and labels on dark | `#EDC797` | |
+| Main image background, footer, dark panels | `#0F2A5C` | white text 13.9 |
+| Buttons and links | `#1F56B3` | white text 6.9 |
+| Pale bands | `#EDF2FA` | links 6.1 |
+| Body text | `#141D2E` | |
+| Accent, for arches and thin lines | `#5B9BE6` | never as text on white (2.9) |
+| Light accent, for announcements and labels on dark | `#BFD6F6` | body text 11.4 |
+
+The palette is blue because the institute's logo is blue. Match the button blue to the logo file once we have it.
 
 - **Type:** IBM Plex Sans and IBM Plex Sans Arabic, one family across both scripts, hosted on our server.
 - **Signature:** a Roman arch around the main photo and the director's portrait, a nod to the arch in Tébessa.
