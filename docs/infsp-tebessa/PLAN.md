@@ -37,7 +37,7 @@ The right-hand column is planned by version in REQUIREMENTS.md.
 ## 4. Phases
 
 ### Phase 0: finish the design, prepare the project
-- Design the missing screens: institute, admission, documents, contact, single announcement. (`frontend-nextjs`)
+- Design all screens. **Done 2026-12-25, waiting for approval** (decision 4).
 - Create the repository; copy `CLAUDE.md`, `.claude/agents/` and these documents into it. (main session)
 - Prove the riskiest link first: publish in FastAPI, see it on a cached Next.js page. (`backend-fastapi`, `frontend-nextjs`)
 - Project skeleton, Docker, PostgreSQL, GitHub Actions with every gate. (`devops`, `backend-fastapi`)

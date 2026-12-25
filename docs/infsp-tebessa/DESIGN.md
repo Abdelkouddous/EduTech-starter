@@ -67,8 +67,9 @@ institute before launch: a vector file, and the rights to the emblem, which show
 
 ## 5. Mockup and tools
 
-Mockup: https://claude.ai/artifact/6xH2z7iN6Vvsbg119TXUbP (private). Home, programme and news pages in French
-and Arabic, desktop and mobile, plus a palette, type and components sheet.
+Mockup: https://claude.ai/artifact/6xH2z7iN6Vvsbg119TXUbP (private). All eight page types of
+v1.0.0 in French and Arabic, desktop and mobile, plus a sheet with palette, type, components and states (one language
+only, expired, no result, message sent). Legal pages follow the announcement layout, without its side box.
 
 | Need | Tool |
 | :--- | :--- |
