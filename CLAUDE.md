@@ -1,10 +1,12 @@
 # INFSPM Tébessa website
 
 Bilingual (Arabic, French) website for a public paramedical training institute, built from the EduTech starter.
+The starter is a demo; this site is a production showcase website.
 
 Read before working:
 - `docs/infsp-tebessa/PLAN.md`: scope, phases, open decisions, who does what
 - `docs/infsp-tebessa/ARCHITECTURE.md`: stack, data model, security, quality gates
+- `docs/infsp-tebessa/DESIGN.md`: visual direction and home page order
 - `docs/infsp-tebessa/CONTENT.md`: facts about the institute, with source and status
 
 **Current phase: planning.** Do not write application code until the user approves the plan and answers
@@ -32,7 +34,8 @@ task 0.2. Until then, do not run the installers they mention.
 
 1. **Never invent facts about the institute**: names, numbers, dates, averages, staff, photos. Use CONTENT.md. If a
    fact is missing or `to confirm`, say so and keep it off release branches.
-2. Do not copy text, logos or design from infspm-alger.com or paramedical-dz.com.
+2. Do not copy text, logos or design from infspm-alger.com, paramedical-dz.com or the
+   schools named in DESIGN.md. Borrow principles only.
 3. Every user-facing string exists in French and Arabic. Every page works in both directions.
 4. No payments, course sales, ratings, chatbot or automatic certificates.
 5. No secrets, demo passwords or real student data in the repository.

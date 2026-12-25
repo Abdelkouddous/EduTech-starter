@@ -1,0 +1,66 @@
+# INFSPM Tébessa: design direction
+
+**Goal:** the page structure of infspm-alger.com, with the finish of a leading nursing school.
+
+## 1. References
+
+Search results most consistently give this top three for QS Nursing 2026: University of Pennsylvania,
+King's College London, Johns Hopkins. The QS page itself was not opened.
+
+| School | Studied? |
+| :--- | :--- |
+| King's College London, https://www.kcl.ac.uk/nmpc | **Yes**: full home page on 2026-12-25, desktop only |
+| Penn Nursing, https://www.nursing.upenn.edu/ | **No**: the site refuses automated browsers (403) |
+| Johns Hopkins, https://nursing.jhu.edu/ | **No**: the site refuses automated browsers (403) |
+
+This direction therefore rests on King's. Full-page screenshots of the other two, taken by hand, would complete it.
+
+## 2. What we take from King's, and what we change
+
+| King's does | We do |
+| :--- | :--- |
+| Large photo of people in uniform, short message in a dark panel | Same idea, real photos of the institute |
+| Six-slide rotating banner | One fixed image and message: lighter, and nothing is hidden |
+| News and events straight after the banner, each with a date | Same; announcements matter most to our visitors |
+| Three "Study with us" cards on a pale band | Our four programmes as cards |
+| "Get to know us" cards | Institute, director's message, placements |
+| Round icons with rankings | Only confirmed figures. The section stays hidden until we have some |
+| Dark footer in columns with contact details | Same |
+| Few colours, square corners, generous spacing | Same principles, our own colours |
+
+We borrow principles, never their logo, photos, text, fonts or exact layout.
+
+## 3. Home page, in order
+
+1. Slim top bar: language switch, phone, sign-in link once a private area exists
+2. Header: logo, name in the current language, menu (Institute, Programmes, Admission, News, Documents, Contact)
+3. Main image, one sentence, two buttons: "Programmes" and "Admission"
+4. Pinned announcement, only when there is one
+5. News and events, with dates
+6. The four programmes
+7. Director's message, with portrait
+8. Admission in brief, and wilayas served
+9. Life at the institute: placements, facilities, photos
+10. Contact, map link, footer
+
+Compared with infspm-alger.com, programmes and admission are added; the app banner and newsletter are left out.
+
+## 4. Visual system (proposal, until the official logo arrives)
+
+| Role | Colour | Contrast |
+| :--- | :--- | :--- |
+| Header, footer, dark panels | `#0B3C49` | white text 11.9 |
+| Buttons and links | `#0F766E` | white text 5.5 |
+| Pale bands | `#EAF1F0` | body text 13.9 |
+| Body text | `#14242A` | |
+| Accent, for dates and markers | `#C8843A` | never as text on white (3.1) |
+
+- **Type:** IBM Plex Sans and IBM Plex Sans Arabic, one family across both scripts, hosted on our server.
+- **Shape:** square or barely rounded corners, thin borders, almost no shadow, no gradients.
+- **Photos:** real and local. Stock images may fill a private prototype but never the live site.
+- **Motion:** short hover and focus changes only.
+
+## 5. Ready when
+
+- Home, programme and news pages are approved as designs, in Arabic and French, at 375 px and 1280 px.
+- Set beside the references, the site holds up on photo quality, spacing and readability.

@@ -2,16 +2,19 @@
 
 **Status: draft for approval. No application code has been changed.**
 
-Companion files: [ARCHITECTURE.md](ARCHITECTURE.md) (how it is built) and
-[CONTENT.md](CONTENT.md) (facts, sources, gaps).
+Companion files: [ARCHITECTURE.md](ARCHITECTURE.md) (how it is built),
+[DESIGN.md](DESIGN.md) (how it looks) and [CONTENT.md](CONTENT.md) (facts, sources, gaps).
 
 ## 1. Goal
+
+The EduTech starter is a demo. **This is a production project: the institute's showcase website.**
 
 A bilingual Arabic and French website for the paramedical training institute in Tébessa that:
 
 1. gives candidates correct information on programmes, admission and wilayas served;
 2. lets staff publish announcements and documents without a developer;
-3. can later give students and teachers a private area.
+3. looks on a par with leading nursing schools (see DESIGN.md);
+4. can later give students and teachers a private area.
 
 **Reference.** infspm-alger.com gives us the page structure only: it still shows placeholder text. We
 aim for a finished site, in two languages, with a real back office.
@@ -33,7 +36,7 @@ automatic certificates. The starter has them; a public institute does not need t
 | # | Question | Recommendation | Blocks |
 | :-- | :--- | :--- | :--- |
 | 1 | Where does the site live? | **A new repository created from this branch**, so the starter stays reusable. Phase 0 deletes a lot of it | Phase 0 |
-| 2 | Has the institute commissioned or approved this? | Get written approval. Until then: private prototype, marked "maquette", hidden from search engines | Any public release |
+| 2 | Is there written approval to publish in the institute's name? The project is confirmed as production; approval is not yet documented | Get it in writing. Until then: private prototype, marked "maquette", hidden from search engines | Any public release |
 | 3 | Is the first release public site plus back office only? | Yes. It needs no student data, so it can go live sooner | Phase 1 |
 | 4 | Where will it be hosted, and can the host run Node? | A server in Algeria with root access | Phase 2 |
 | 5 | Who approves content, in both languages? | One named person at the institute | Phase 2 |
@@ -48,9 +51,10 @@ automatic certificates. The starter has them; a public institute does not need t
 | 0.2 Run the pending Laravel Boost setup that `backend/CLAUDE.md` asks for | `backend-laravel` |
 | 0.3 Remove the commerce, consultation, review and certificate code with its routes, tables and tests | `backend-laravel` |
 | 0.4 Install Inertia, Fortify and Filament; set up roles; drop `users.role` | `backend-laravel` |
-| 0.5 React entry point in `backend/resources/js`: FR/AR layout, design tokens, base components | `frontend-inertia` |
-| 0.6 Delete root `src/`, `server.ts` and the Node server once 0.5 has taken what it needs | `frontend-inertia` |
-| 0.7 Working Docker setup with MariaDB, and GitHub Actions running every gate | `devops` |
+| 0.5 Design home, programme and news pages from DESIGN.md. **You approve before 0.6** | `frontend-inertia` |
+| 0.6 React entry point in `backend/resources/js`: FR/AR layout, design tokens, base components | `frontend-inertia` |
+| 0.7 Delete root `src/`, `server.ts` and the Node server once 0.6 has taken what it needs | `frontend-inertia` |
+| 0.8 Working Docker setup with MariaDB, and GitHub Actions running every gate | `devops` |
 
 **Done when** a fresh clone starts with one command, `/fr` and `/ar` render from the server in the right
 direction, an admin can sign in at `/admin`, and CI is green.

@@ -12,7 +12,8 @@ You may edit `backend/resources/js/` and `backend/resources/css/`. In phase 0 yo
 and Node server files, but only when the task says so. If you need different data, ask for a new prop: do not work
 around it.
 
-Start by reading `docs/infsp-tebessa/ARCHITECTURE.md`, sections 4 and 7.
+Start by reading `docs/infsp-tebessa/ARCHITECTURE.md`, sections 4 and 7, and
+`docs/infsp-tebessa/DESIGN.md`, which sets the look and the home page order.
 
 Who you design for: candidates on low-cost Android phones and slow connections, mostly arriving from Facebook links.
 They want a date, a condition or a PDF. Put those first. The site should look like a serious public institution, not
